@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Desafio_menuFuncao")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+beb71acc26c538a7cb1f71cbf3d118c5af2a66ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("Desafio_menuFuncao")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Desafio_menuFuncao")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
